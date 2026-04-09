@@ -9,7 +9,7 @@
 - **Topic:** `savonia/ahmedDaba/temperature`
 
 ## Grafana Dashboard
-![Grafana Dashboard](screenshot.png)
+!![alt text](image.png)
 
 The panel shows a live time series graph of incoming temperature values subscribed from the MQTT topic.
 
